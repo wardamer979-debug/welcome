@@ -1,0 +1,335 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #fff;
+    color: #000;
+    transition: background 0.3s ease;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    direction: rtl;
+}
+
+/* ===== DARK MODE ===== */
+.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+.dark-mode .first_servise,
+.dark-mode .second_servise,
+.dark-mode .third_servise,
+.dark-mode .forth_servise {
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+    color: #ffffff;
+}
+
+.dark-mode .servise h3,
+.dark-mode .servise h5 {
+    color: #ffffff;
+}
+
+.dark-mode .servise_buttoms {
+    background-color: #a34a00;
+}
+
+.dark-mode .title {
+    color: #ff8c00;
+}
+
+/* ===== HEADER ===== */
+header {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.title {
+    color: #8F3E00;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style: none;
+    justify-content: flex-start;
+}
+
+/* ===== BUTTONS ===== */
+.buttoms, #toggleBtn {
+    padding: 10px 20px;
+    border: 0;
+    border-radius: 100px;
+    background-color: #8F3E00;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s;
+    white-space: nowrap;
+}
+
+.buttoms:hover, #toggleBtn:hover {
+    box-shadow: 0 0 15px #8F3E00;
+    transform: scale(1.05);
+}
+
+.buttoms:active, #toggleBtn:active {
+    background-color: #000;
+    box-shadow: none;
+    transform: scale(0.97);
+}
+
+/* ===== HEADINGS ===== */
+.apper_h {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.lower_h {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    margin-bottom: 60px;
+    padding: 0 20px;
+    text-align: center;
+}
+
+h2 {
+    color: #8F3E00;
+    font-weight: bolder;
+}
+
+/* ===== SERVICE CARDS ===== */
+.servise {
+    background-color: #8F3E00;
+    border-radius: 40px;
+    width: 95%;
+    margin: auto;
+    padding: 30px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.first_servise,
+.second_servise,
+.third_servise,
+.forth_servise {
+    width: 220px;
+    min-height: 280px;
+    background-color: #fff;
+    border-radius: 40px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    flex: 1 1 200px;
+    max-width: 250px;
+}
+
+h5{
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.servise_buttoms {
+    padding: 10px 25px;
+    margin-top: auto;
+    padding-top: 12px;
+    border: 0;
+    border-radius: 100px;
+    background-color: #8F3E00;
+    color: #ffffff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+    margin-top: 20px;
+}
+
+.servise_buttoms:hover {
+    box-shadow: 0 0 15px #8F3E00;
+    transform: scale(1.05);
+}
+
+.servise_buttoms:active {
+    background-color: #000;
+    box-shadow: none;
+    transform: scale(0.97);
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: #8F3E00;
+    padding: 50px 40px;
+    margin-top: 50px;
+}
+
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.footer-section {
+    flex: 1 1 200px;
+    min-width: 160px;
+}
+
+.contactus {
+    background-color: #8F3E00;
+    flex: 1 1 200px;
+    min-width: 160px;
+}
+
+.contactus h2,
+.contactus h3 {
+    color: #fff;
+    margin-bottom: 6px;
+}
+
+.who_are_we {
+    background-color: #8F3E00;
+    color: white;
+    flex: 1 1 200px;
+    min-width: 160px;
+}
+
+.who_are_we h3 {
+    color: #fff;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.who_are_we p {
+    color: #fff;
+    font-size: 14px;
+    line-height: 1.7;
+    max-width: 260px;
+    text-align: center;
+    margin: 0 auto;
+    display: block;
+    font-weight: normal;
+}
+
+.liks {
+    flex: 1 1 200px;
+    min-width: 160px;
+}
+
+.liks h3 {
+    color: #fff;
+    margin-bottom: 12px;
+    text-align: right;
+}
+
+.nn {
+    display: flex;
+    justify-content: flex-end;
+    padding: 5px 0;
+}
+
+.li {
+    text-decoration: none;
+    color: #fff;
+    font-size: 15px;
+    transition: opacity 0.2s;
+}
+
+.li:hover {
+    opacity: 0.75;
+}
+
+.o {
+    color: #fff;
+    text-align: right;
+}
+
+/* ===== RESPONSIVE: Tablet ===== */
+@media (max-width: 768px) {
+    header {
+        padding: 15px 20px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav ul {
+        gap: 8px;
+    }
+
+    .buttoms, #toggleBtn {
+        padding: 8px 15px;
+        font-size: 13px;
+    }
+
+    .servise {
+        border-radius: 25px;
+        padding: 20px 15px;
+    }
+
+    .first_servise,
+    .second_servise,
+    .third_servise,
+    .forth_servise {
+        max-width: 100%;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nn {
+        justify-content: flex-start;
+    }
+
+    .liks h3 {
+        text-align: left;
+    }
+}
+
+/* ===== RESPONSIVE: Mobile ===== */
+@media (max-width: 480px) {
+    header {
+        padding: 12px 15px;
+    }
+
+    .title {
+        font-size: 20px;
+    }
+
+    .apper_h h2,
+    .lower_h h2 {
+        font-size: 18px;
+    }
+
+    .servise {
+        width: 100%;
+        border-radius: 20px;
+    }
+
+    footer {
+        padding: 35px 20px;
+    }
+}

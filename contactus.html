@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إتصل بنا - Loving Homes</title>
+    <link rel="stylesheet" href="contactus.css">
+</head>
+
+<body>
+    <header>
+        <a href="mainpage.html" class="title">loving homes</a>
+
+        <nav>
+            <ul>
+                <li><button class="buttoms" onclick="window.location.href='index.html'">الصفحة الرئيسية</button></li>
+                <li><button class="buttoms" onclick="window.location.href='fatilaties.html'">المرافق</button></li>
+                <li><button class="buttoms" onclick="window.location.href='pakegese.html'">الحزم</button></li>
+                <li><button class="buttoms" onclick="window.location.href='Residencies.html'">الإقامات الطويلة</button></li>
+                <li><button class="buttoms">إتصل بنا</button></li>
+                <li><button id="toggleBtn"> الوضع الداكن</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="apper_h">
+        <h2>إتصل بنا</h2>
+    </div>
+
+    <div class="lower_h">
+        <p>إتصل بنا في أي وقت تريده فنحن نوفر خدمة رد على مدار اليوم فزبوننا يهمنا. إضغط على زر إتصل بنا لكي تظهر لك رسالة يوجد فيها رقمنا لكي تخصص الحزمة التي تريدها أو المرفق الذي تريده ونحن سنكون في خدمتك.</p>
+    </div>
+
+    <div class="contact-container">
+        <div class="contact-form-card">
+            <div class="input-group">
+                <label>يرجى إدخال إسم المستخدم</label>
+                <input type="text" placeholder="اكتب الاسم هنا..." required>
+            </div>
+
+            <div class="input-group" >
+                <label>يرجى إدخال نوع حيوانك الأليف</label>
+                <input type="text" placeholder="مثلاً: كلب، قط..." required>
+            </div>
+
+            <div class="input-group">
+                <label>يرجى اختيار نوع المرفق</label>
+                <select class="custom-select" required>
+                    <option value="" disabled selected>اختر المرفق...</option>
+                    <option value="Barber shop and spa">صالة حلاقة وومنتجع</option>
+                    <option value="Rooms have heating">غرف مزودة بتدفئة</option>
+                    <option value="Delivery to and from">خدمة توصيل من وإلى</option>
+                    <option value="Safe outdoor pastures">مراعي خارجية أمنة</option>
+                    <option value="Veterinary services">الخدمات البيطرية</option>
+                    <option value="Pet monitoring">مراقبة الحيوانات الأليفة</option>
+                    <option value="Walking in the woods">التمشية في الغابات</option>
+                    <option value="Private grass areas">مساحات عشب خاصة</option>
+                    <option value="Indoor playpen">حظيرة لعب داخلية</option>
+
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>يرجى اختيار نوع الحزمة</label>
+                <select class="custom-select" required>
+                    <option value="" disabled selected>اختر الحزمة...</option>
+                    <option value="daily">الحزمة اليومية</option>
+                    <option value="classic">الحزمة الكلاسيكية</option>
+                    <option value="premium">الحزمة المميزة</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>يرجى اختيار نوع الإقامة الطويلة</label>
+                <select class="custom-select" required>
+                    <option value="" disabled selected>اختر مدة الإقامة...</option>
+                    <option value="week">أسبوع</option>
+                    <option value="month">شهر</option>
+                    <option value="3months">3 أشهر</option>
+                </select>
+            </div>
+
+            <button class="submit-btn">إتصل بنا</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h2>إتصل بنا</h2>
+                <p class="contact-item"> رقم التواصل: 0782141271</p>
+                <p class="contact-item"> البريد الإلكتروني: wward9792@gmail.com</p>
+                <p class="contact-item"> الموقع: هونج كونج</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>من نحن</h3>
+                <p class="k">نحن شركة متخصصة في تقديم خدمات رعاية الكلاب، ونسعى إلى توفير أفضل مستوى من العناية والاهتمام بحيواناتكم الأليفة. نؤمن بأن الكلاب ليست مجرد حيوانات أليفة، بل هي جزء من العائلة.</p>
+            </div>
+
+            <div class="footer-section">
+                <div class="footer-links">
+                    <h3 style="color:white; margin-bottom:12px;">روابط سريعة</h3>
+                    <a href="index.html">الصفحة الرئيسية</a>
+                    <a href="fatilaties.html">المرافق</a>
+                    <a href="pakegese.html">الحزم</a>
+                    <a href="Residencies.html">الإقامات الطويلة</a>
+                    <a href="#">إتصل بنا</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    
